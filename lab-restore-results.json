@@ -1,0 +1,10 @@
+{
+  "exercise": "EVD-LAB-001",
+  "provenance": "Executed in isolated local workspace with two fictional records; no real Nexora or user VM data.",
+  "original_sha256": "2159961513f65388626628cdf2f323b850abb844d4c5daec12899bb3afc4044d",
+  "restored_sha256": "2159961513f65388626628cdf2f323b850abb844d4c5daec12899bb3afc4044d",
+  "restored_matches_original": true,
+  "tampered_sha256": "9519d4ef2761cf9b3aa0f2a0ec269f7081906636b2a60242a1e2a8cc7acdd7f0",
+  "tamper_detected": true,
+  "limitations": "File-level exercise only. Does not establish production backup coverage, retention, AWS RTO/RPO, or control effectiveness."
+}

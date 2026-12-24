@@ -1,0 +1,254 @@
+{
+  "engine": "Artifact Tool spreadsheet recalculation engine; no Microsoft Excel test",
+  "results": [
+    {
+      "id": "RSK-001",
+      "cell": "L7",
+      "old": 3,
+      "input": 1,
+      "before": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "after": {
+        "score": 5,
+        "rating": "Medium",
+        "appetite": "Within appetite",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": 5,
+        "linkedRating": "Medium",
+        "unscored": 0
+      },
+      "restored": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-005",
+      "cell": "L11",
+      "old": 3,
+      "input": 2,
+      "before": {
+        "score": 12,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 12,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "after": {
+        "score": 8,
+        "rating": "Medium",
+        "appetite": "Within appetite",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": 8,
+        "linkedRating": "Medium",
+        "unscored": 0
+      },
+      "restored": {
+        "score": 12,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 12,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-008",
+      "cell": "L14",
+      "old": 3,
+      "input": 1,
+      "before": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "after": {
+        "score": 5,
+        "rating": "Medium",
+        "appetite": "Within appetite",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": 5,
+        "linkedRating": "Medium",
+        "unscored": 0
+      },
+      "restored": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-015",
+      "cell": "L21",
+      "old": 4,
+      "input": 3,
+      "before": {
+        "score": 20,
+        "rating": "Critical",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 20,
+        "linkedRating": "Critical",
+        "unscored": 0
+      },
+      "after": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "restored": {
+        "score": 20,
+        "rating": "Critical",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 20,
+        "linkedRating": "Critical",
+        "unscored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-019",
+      "cell": "L25",
+      "old": 3,
+      "input": 1,
+      "before": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "after": {
+        "score": 5,
+        "rating": "Medium",
+        "appetite": "Within appetite",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": 5,
+        "linkedRating": "Medium",
+        "unscored": 0
+      },
+      "restored": {
+        "score": 15,
+        "rating": "High",
+        "appetite": "Above appetite",
+        "dashboard": 18,
+        "above": 18,
+        "linkedScore": 15,
+        "linkedRating": "High",
+        "unscored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-001 invalid input",
+      "cell": "L7",
+      "input": 0,
+      "after": {
+        "score": "",
+        "rating": "",
+        "appetite": "Unassessed",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": "",
+        "linkedRating": "",
+        "unscored": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-001 invalid input",
+      "cell": "L7",
+      "input": 6,
+      "after": {
+        "score": "",
+        "rating": "",
+        "appetite": "Unassessed",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": "",
+        "linkedRating": "",
+        "unscored": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-001 invalid input",
+      "cell": "L7",
+      "input": null,
+      "after": {
+        "score": "",
+        "rating": "",
+        "appetite": "Unassessed",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": "",
+        "linkedRating": "",
+        "unscored": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "RSK-001 invalid input",
+      "cell": "L7",
+      "input": 2.5,
+      "after": {
+        "score": "",
+        "rating": "",
+        "appetite": "Unassessed",
+        "dashboard": 17,
+        "above": 17,
+        "linkedScore": "",
+        "linkedRating": "",
+        "unscored": 1
+      },
+      "pass": true
+    }
+  ]
+}

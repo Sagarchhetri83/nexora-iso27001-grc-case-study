@@ -14,6 +14,18 @@ An end-to-end information security management system (ISMS) readiness case study
 | [ISMS implementation handbook (.docx)](Nexora_ISMS_Implementation_Handbook.docx) | 10-page editable implementation guide, including 13 proposed information security policies. |
 | [Executive readiness report (.pdf)](Nexora_ISMS_Executive_Report.pdf) | Three-page management summary of exposure, readiness gaps and proposed next steps. |
 
+## Version 2 — intern learning and validation review
+
+25 December 2026. This follow-up is AI-assisted work structured as a GRC intern exercise. The portfolio owner still needs to complete the personal review and independently reproduce the practice exercise before claiming personal execution.
+
+- [Five risk rating challenges and control-reference review](RISK-REVIEW.md)
+- [93 scope-specific draft SoA rationales](SOA-REVIEW.md)
+- [Formula validation and practical lab log](VALIDATION-LOG.md)
+- [Raw observed formula checks](formula-results.json)
+- [Reproducible backup/restore exercise](lab-restore.py) and [actual local output](lab-restore-results.json)
+
+The original Excel, Word and PDF preserve the dated baseline. Proposed rationale and mapping changes are documented as an addendum for review. The nine workbook recalculation checks passed in a spreadsheet engine. A small isolated file-level backup and restore exercise was executed on synthetic records. Neither result establishes operating effectiveness in Nexora or the learner's own VM.
+
 ## Assessment methodology
 
 1. Define organizational context, scope, interested parties and objectives.
