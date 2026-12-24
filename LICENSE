@@ -1,0 +1,32 @@
+Nexora Technologies — GRC & ISMS Case Study
+Dual-license notice
+
+Copyright (c) 2026 Sagar Chhetri, to the extent rights are held.
+
+1. Documentation and educational materials
+   The original documentation, spreadsheets, reports, Markdown guides,
+   project-created visual previews, and other non-code educational materials
+   in this repository are licensed under Creative Commons Attribution 4.0
+   International (CC BY 4.0), to the extent the licensor holds the rights.
+   See LICENSE-CC-BY-4.0.txt and https://creativecommons.org/licenses/by/4.0/
+
+2. Code
+   The original Python scripts and other standalone source-code files in this
+   repository are licensed under the MIT License (SPDX: MIT).
+   See LICENSE-MIT.txt for the full terms.
+
+3. Third-party material and limitations
+   No rights are granted in third-party materials, including ISO/IEC standards,
+   external reference documents, third-party trademarks, or content for which
+   the licensor does not hold the relevant rights. Such material remains
+   subject to its own terms. References do not imply certification, affiliation,
+   or endorsement. Nexora is a fictional case study; simulated findings and
+   training results are not evidence of a real organization's compliance.
+
+Suggested attribution for the educational materials:
+   Nexora Technologies — GRC & ISMS Case Study, Sagar Chhetri (2026),
+   https://github.com/Sagarchhetri83/nexora-iso27001-grc-case-study,
+   licensed under CC BY 4.0. Indicate whether changes were made.
+
+The applicable full license text governs each category. Nothing in this notice
+restricts uses otherwise permitted by law or grants rights that do not exist.

@@ -19,6 +19,7 @@ A hands-on, documentation-based portfolio project exploring how a junior Governa
 - [Individual learning and contribution guide](#8-individual-learning-and-contribution-guide)
 - [Workbook previews](#9-workbook-previews)
 - [Skills and references](#10-skills-and-references)
+- [License](#11-license)
 
 ## 1. Project overview
 
@@ -399,5 +400,18 @@ Five risk-specific mapping sets have been reference-checked against public mater
 - **Baseline:** master Excel workbook, implementation handbook, executive report and visual previews.
 - **Version 2:** risk-rating challenges, scope-specific SoA draft rationales, nine calculation checks and reproducible local lab evidence; original baseline retained.
 - **Guided README:** consolidated instructions for understanding, reproducing and extending the case study.
+
+## 11. License
+
+Copyright © 2026 Sagar Chhetri, to the extent rights are held.
+
+| Material | License |
+|---|---|
+| Original documentation, Excel workbook, Word and PDF reports, Markdown guides and project-created visuals | [CC BY 4.0](LICENSE-CC-BY-4.0.txt) |
+| Original Python scripts and standalone source code | [MIT](LICENSE-MIT.txt) |
+
+See the [dual-license notice](LICENSE) for scope and suggested attribution. CC BY 4.0 requires appropriate credit, a license link and an indication of changes. The MIT license applies to code; preserve its copyright and permission notices. Both allow commercial reuse under their terms.
+
+Third-party materials, ISO/IEC standards and trademarks are excluded. The license applies only to rights held by the licensor; it does not establish ownership of AI-generated material or imply ISO endorsement.
 
 **Portfolio owner:** [Sagar Chhetri](https://github.com/Sagarchhetri83) — B.Tech CSE (Cybersecurity), developing practical skills in Governance, Risk and Compliance.
